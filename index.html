@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Static Website</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-3gkQm7Qj1QJc0kq1bVQ2uYkQw6Cq4Y9I6bQe6s3s5zK1r9k7v1Qn5G1Wc1x2Y3Z4" crossorigin="anonymous">
+  <!-- Font Awesome -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <!-- AOS (Animate on Scroll) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div></div>
+      <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+    </div>
+  </div>
+
+  <main class="layout container">
+    <div class="content-inner">
+      <div class="profile-center" data-aos="fade-down">
+        <div class="avatar" style="width:120px;height:120px;margin:0 auto;">
+          <img src="https://i.pravatar.cc/300?img=12" alt="Naufal" class="avatar-img">
+        </div>
+        <h1 id="greeting" class="h4 mt-3">Halo — saya Naufal</h1>
+        <p class="lead small">Web Programmer • Frontend &amp; Backend</p>
+        <nav class="center-nav mt-3" aria-label="Main">
+          <a href="#about" class="me-3 link-muted"><i class="fa-regular fa-user me-1"></i>About</a>
+          <a href="#experience" class="me-3 link-muted"><i class="fa-regular fa-briefcase me-1"></i>Experience</a>
+          <a href="#projects" class="link-muted"><i class="fa-regular fa-folder-open me-1"></i>Projects</a>
+        </nav>
+      </div>
+
+      <section id="home" data-aos="fade-up">
+        <h2>Selamat datang</h2>
+        <p>Halo, saya <strong>Naufal</strong>. Saya seorang mahasiswa yang menyukai pembuatan aplikasi web modern dan pengalaman pengguna yang baik.</p>
+      </section>
+
+      <section id="about" data-aos="fade-up">
+        <h2>Tentang Saya</h2>
+        <p>Saya berpengalaman membangun aplikasi menggunakan Laravel, databases, serta deployment ke layanan cloud. Saya senang membuat kode yang bersih dan terdokumentasi.</p>
+        <ul>
+          <li>Peran: Web Programmer</li>
+          <li>Keahlian: Laravel, PHP, MySQL, REST API</li>
+          <li>Lokasi: Surabaya</li>
+        </ul>
+        <div class="mt-3">
+          <strong>Skills:</strong>
+          <div class="d-flex flex-wrap gap-2 mt-2">
+            <span class="badge bg-secondary">Laravel</span>
+            <span class="badge bg-secondary">PHP</span>
+            <span class="badge bg-secondary">JavaScript</span>
+            <span class="badge bg-secondary">MySQL</span>
+            <span class="badge bg-secondary">HTML</span>
+            <span class="badge bg-secondary">CSS</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" data-aos="fade-up">
+        <h2>Pendidikan</h2>
+        <p>Mahasiswa Telkom University Surabaya (2024 - sekarang).</p>
+        <div class="mt-3">
+          <h6>Internship & Projects</h6>
+          <ul>
+            <li>Frontend internship - Company X (2024)</li>
+            <li>Open-source contributor - small Laravel packages</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="projects" data-aos="fade-up">
+        <h2>Projects</h2>
+        <div class="row row-cols-1 row-cols-md-2 g-3">
+          <div class="col" data-aos="zoom-in" data-aos-delay="50">
+            <div class="card h-100 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1557800636-894a64c1696f?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=abcd" class="card-img-top" alt="Project A">
+              <div class="card-body">
+                <h5 class="card-title">Project A</h5>
+                <p class="card-text">Laravel project with authentication and CRUD features.</p>
+                <a href="#" class="btn btn-sm btn-outline-primary">Lihat detail</a>
+              </div>
+            </div>
+          </div>
+          <div class="col" data-aos="zoom-in" data-aos-delay="120">
+            <div class="card h-100 shadow-sm">
+              <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=efgh" class="card-img-top" alt="Project B">
+              <div class="card-body">
+                <h5 class="card-title">Project B</h5>
+                <p class="card-text">Web app built with Laravel + Vue integration.</p>
+                <a href="#" class="btn btn-sm btn-outline-primary">Lihat detail</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:naufal@example.com">fitra5787@gmail.com</a></p>
+        <p>GitHub: <a href="#">github.com/username</a></p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <p>© <span id="currentYear">2025</span> Naufal — Web Programmer</p>
+  </footer>
+
+  <!-- Bootstrap bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-2Q3j4k5Pq6r7s8t9u0v1w2x3y4z5a6b7c8d9e0f1g2h3i4j5k6l7m8n9o0p1q2r3" crossorigin="anonymous"></script>
+  <!-- AOS JS -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="scripts.js"></script>
+</body>
+</html>
